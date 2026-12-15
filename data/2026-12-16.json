@@ -2143,5 +2143,410 @@
     },
     "source_timestamp": "12-16 04:10",
     "id": 85
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.158.71",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 44.92,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 186.31,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 76.54,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 86
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.39.87",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 48.51,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 187.31,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 76.01,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:11",
+    "id": 87
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.33.174",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 48.85,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 190.5,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 76.26,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:11",
+    "id": 88
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.45.92",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 47.2,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 195.3,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 78.53,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 89
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.144.164",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 53.04,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 190.25,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 78.29,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 90
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.155.252",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 53.05,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 192.68,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 78.43,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 91
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.47.194",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 52.9,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 204.84,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 75.29,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 92
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.42.231",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 63.68,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 191.26,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 78.18,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 93
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.156.198",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 67.34,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 197.23,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 77.13,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 94
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.43.197",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 69.39,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 203.69,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 71.43,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:03",
+    "id": 95
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.154.155",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 91.7,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 182.43,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 77.22,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 96
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.40.111",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 88.06,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 187.96,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 78.67,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:11",
+    "id": 97
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "104.18.44.239",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 88.13,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 190.43,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 76.98,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 98
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.159.42",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 95.37,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 184.01,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 76.6,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 99
+  },
+  {
+    "network": "multi",
+    "preferred_ip": "172.64.147.131",
+    "packet_loss": null,
+    "latency_ms": null,
+    "speed_mb_s": null,
+    "bandwidth_mb": null,
+    "source": "wetest_total_v4",
+    "ip_version": 4,
+    "timestamp": "2026-12-16T06:00:54.221383+08:00",
+    "source_metrics": {
+      "China Mobile": {
+        "latency_ms": 51.26,
+        "colo": "HKG"
+      },
+      "China Unicom": {
+        "latency_ms": 231.53,
+        "colo": "LAX"
+      },
+      "China Telecom": {
+        "latency_ms": 78.98,
+        "colo": "SIN"
+      }
+    },
+    "source_timestamp": "12-16 05:07",
+    "id": 100
   }
 ]
